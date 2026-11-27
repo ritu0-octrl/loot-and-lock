@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Check | Loot & Lock</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <div id="security-app"></div>
+    <script type="module" src="/src/security-check.js"></script>
+</body>
+
+</html>
+
+
+<section class="fingerprint-explainer">
+
+    <span class="eyebrow">UNDERSTANDING YOUR FILE</span>
+
+    <h2>Every file leaves a digital fingerprint.</h2>
+
+    <p>
+        SHA-256 converts the contents of a file into a
+        64-character hexadecimal fingerprint. Even a tiny
+        change to the file produces a different fingerprint.
+    </p>
+
+    <div class="fingerprint-steps">
+
+        <div>
+            <span>01</span>
+            <h3>Identify</h3>
+            <p>
+                Generate a fingerprint that identifies the exact
+                contents of the selected file.
+            </p>
+        </div>
+
+        <div>
+            <span>02</span>
+            <h3>Compare</h3>
+            <p>
+                Use that fingerprint to search for an existing
+                report in a threat-intelligence database.
+            </p>
+        </div>
+
+        <div>
+            <span>03</span>
+            <h3>Understand</h3>
+            <p>
+                Review available security detections and make
+                a more informed decision about the file.
+            </p>
+        </div>
+
+    </div>
+
+    <p class="fingerprint-disclaimer">
+        A fingerprint does not prove that a file is safe.
+        It is an identification tool, not a malware detector.
+    </p>
+
+</section>
