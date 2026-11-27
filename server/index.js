@@ -1,9 +1,13 @@
-
 import express from 'express';
 import dotenv from 'dotenv';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { fileProvider, urlProvider } from './providers.js';
 
+
 dotenv.config();
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -91,7 +95,8 @@ try {
     });
   }
 });
-
+// Serve the production website built by Vite
+app.use(express.static(path.join(__dirname, '../dist')));
 app.listen(PORT, () => {
   console.log(`Loot & Lock backend running at http://localhost:${PORT}`);
 });
